@@ -20,4 +20,4 @@ The opening-bolt module sets the native startup flag on newly issued crossbows f
 
 ## Distribution status
 
-This repository is a private source snapshot for review before a release decision. It contains authored source and build references. Steam game assets, mod dependencies, binary overrides, save data, and captures are excluded. There are no release packages or distribution license in this snapshot.
+This repository is a source snapshot for review before a release decision. It contains authored source and build references. Steam game assets, mod dependencies, binary overrides, save data, and captures are excluded. There are no release packages or distribution license in this snapshot.
